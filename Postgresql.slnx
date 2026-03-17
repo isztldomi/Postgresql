@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Postgresql.DataAccess/Postgresql.DataAccess.csproj" />
+  <Project Path="Postgresql.React/postgresql.react.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Postgresql.WebApi/Postgresql.WebApi.csproj" />
+</Solution>
