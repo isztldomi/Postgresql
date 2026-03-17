@@ -4,5 +4,6 @@
     <Build />
     <Deploy />
   </Project>
+  <Project Path="Postgresql.Shared/Postgresql.Shared.csproj" Id="77463b8f-d191-4004-8c19-3c84b6e3e946" />
   <Project Path="Postgresql.WebApi/Postgresql.WebApi.csproj" />
 </Solution>
